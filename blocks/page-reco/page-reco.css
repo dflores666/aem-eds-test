@@ -1,0 +1,7 @@
+.hello-container {
+    padding: 20px;
+    background: #f0f8ff;
+    border: 2px solid #0073e6;
+    border-radius: 12px;
+    font-family: sans-serif;
+}

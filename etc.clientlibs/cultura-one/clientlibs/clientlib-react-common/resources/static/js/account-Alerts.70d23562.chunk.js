@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcultura_one=self.webpackChunkcultura_one||[]).push([[4939],{14028:function(e,n,u){u.r(n),u.d(n,{default:function(){return t}});u(47313);var r=u(46417),t=function(){return(0,r.jsx)("div",{children:(0,r.jsx)("h2",{children:"Page Mes Alerts"})})}}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkcultura_one=self.webpackChunkcultura_one||[]).push([[6109],{67413:function(e,u,n){n.r(u),n.d(u,{default:function(){return t}});n(47313);var r=n(46417),t=function(){return(0,r.jsx)("div",{children:(0,r.jsx)("h2",{children:"Page Mes CulturaBenefits"})})}}}]);
