@@ -117,7 +117,7 @@ async function loadLazy(doc) {
   loadFonts();
 
   loadScript(
-    "/etc.clientlibs/cultura-one/clientlibs/clientlib-react-common.ACSHASH8d95f57bf58650e81b6c904c1d02245b.js"
+    "/etc.clientlibs/cultura-one/clientlibs/clientlib-react-common/resources/static/js/main.1b84d90c.js"
   );
   loadCSS(
     "/etc.clientlibs/cultura-one/clientlibs/clientlib-site.ACSHASH344f8cbe67b46d354c2c00c7f521807c.css"
