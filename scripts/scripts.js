@@ -117,8 +117,14 @@ async function loadLazy(doc) {
   loadFonts();
 
   loadScript(
-    "/etc.clientlibs/cultura-one/clientlibs/clientlib-react-common/resources/static/js/main.1b84d90c.js"
+    "/etc.clientlibs/cultura-one/clientlibs/clientlib-react-common/resources/static/js/main.d26197d7.js"
   );
+  loadScript(
+    "http://localhost:6517/etc.clientlibs/cultura-one/clientlibs/clientlib-site.ACSHASH662b2f800f0650b068604b2aa01abba8.js"
+  );
+  // loadScript(
+  //   "http://localhost:6517/etc.clientlibs/cultura-one/clientlibs/clientlib-dependencies.ACSHASH5eafcfc8eb0d10245b859ff5971c16a1.js"
+  // );
   loadCSS(
     "/etc.clientlibs/cultura-one/clientlibs/clientlib-site.ACSHASH344f8cbe67b46d354c2c00c7f521807c.css"
   );

@@ -17,7 +17,10 @@ export default async function decorate(block) {
 
   block.innerHTML = `
     <div class="reco-react-container">
-      <wc-checkout></wc-checkout>
+    <div>
+          <wc-checkout></wc-checkout>
+
+    </div>
     </div>
   `;
 }

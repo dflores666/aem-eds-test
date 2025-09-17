@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkcultura_one=self.webpackChunkcultura_one||[]).push([[8176],{82573:function(e,n,u){u.r(n);var t=u(47313),r=u(60635),c=u(46417),a=(0,t.lazy)((function(){return u.e(6027).then(u.bind(u,75853))})),l=(0,t.memo)((function(){return(0,c.jsx)(r.default,{children:(0,c.jsx)(a,{})})}));n.default=l}}]);

@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkcultura_one=self.webpackChunkcultura_one||[]).push([[254],{32214:function(e,n,u){u.r(n);var r=u(47313),t=u(46417),l=(0,r.lazy)((function(){return u.e(476).then(u.bind(u,22433))}));n.default=function(){return document.querySelector("#react-seller-page")?(0,t.jsx)(r.Suspense,{fallback:(0,t.jsx)(t.Fragment,{}),children:(0,t.jsx)(l,{})}):null}}}]);

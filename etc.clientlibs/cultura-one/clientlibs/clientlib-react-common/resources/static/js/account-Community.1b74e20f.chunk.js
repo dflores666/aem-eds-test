@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkcultura_one=self.webpackChunkcultura_one||[]).push([[6943],{94522:function(n,u,e){e.r(u),e.d(u,{default:function(){return t}});e(47313);var r=e(46417),t=function(){return(0,r.jsx)("div",{children:(0,r.jsx)("h2",{children:"Page Mes Community"})})}}}]);

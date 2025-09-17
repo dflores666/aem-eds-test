@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkcultura_one=self.webpackChunkcultura_one||[]).push([[2116],{22521:function(e,n,u){u.r(n),u.d(n,{default:function(){return c}});u(47313);var r=u(46417),c=function(){return(0,r.jsx)("div",{children:(0,r.jsx)("h2",{children:"Page Mes Reviews"})})}}}]);

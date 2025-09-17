@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkcultura_one=self.webpackChunkcultura_one||[]).push([[3728],{51548:function(u,e,n){n.r(e),n.d(e,{default:function(){return t}});n(47313);var r=n(46417),t=function(){return(0,r.jsx)("div",{children:(0,r.jsx)("h2",{children:"Page Mes Logout"})})}}}]);
